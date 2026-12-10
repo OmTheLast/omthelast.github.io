@@ -13,5 +13,10 @@
     "file": "hinglish-results.svg",
     "source": "https://github.com/OmTheLast/mBERT-vs-MuRIL-cross-dataset-hinglish-hate/blob/86a670c51f28826d9b643a4fc5569ecd232ecea0/results/result_analysis/readme-matched-results.svg",
     "sha256": "156c7dec4edcaf8a3a72ed2562b22db377f72eedbc80968ce763491e9c81002c"
+  },
+  {
+    "file": "jee-confirmation120.png",
+    "source": "https://github.com/OmTheLast/LlamaJEE.js/blob/77297f8e0be6a5120fa7ee336f393689a2f86b3b/charts/confirmation120.png",
+    "sha256": "575b8c3f406bd43b5ba2f8975252cc822474f684263c48b8ae058ce1a1a34cb1"
   }
 ]
