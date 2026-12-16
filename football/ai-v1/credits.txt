@@ -1,0 +1,6 @@
+Sentence Transformers all-MiniLM-L6-v2, quantized ONNX conversion by Xenova.
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/751bff37182d3f1213fa05d7196b954e230abad9/
+Model and vocabulary unchanged. See apache.txt for the Apache 2.0 licence.
+The local index contains embeddings of example football questions.
+ONNX Runtime Web 1.22.0 © Microsoft Corporation. See runtime.txt and notices.txt.
